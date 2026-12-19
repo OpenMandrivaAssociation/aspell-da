@@ -12,11 +12,11 @@
 Summary:	%{languageenglazy} files for aspell
 Name:		aspell-%{languagecode}
 Version:	1.7.42
-Release:	12
+Release:	13
 Epoch:		1
 Group:		System/Internationalization
 License:	GPLv2
-Url:		https://da.speling.org/
+Url:		https://github.com/mortenivar/aspell-da
 Source0:	http://da.speling.org/filer/new_aspell-da-%version.tar.bz2
 BuildRequires:	autoconf
 BuildRequires:	automake
